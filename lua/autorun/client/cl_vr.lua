@@ -69,7 +69,7 @@ console.register_variable(
 	"If disabled, tracked device poses will not be updated."
 )
 
-locale.load("vr_components.txt")
+locale.load("virtual_reality")
 
 local g_debug_hmd
 console.register_command("vr_debug_launch", function()
